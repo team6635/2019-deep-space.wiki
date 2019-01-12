@@ -1,0 +1,12 @@
+```yaml
+0: A
+1: B
+2: X
+3: Y
+4: LB
+5: RB
+6: BACK
+7: START
+8: LEFT JOYSTICK BUTTON
+9: RIGHT JOYSTICK BUTTON
+```
